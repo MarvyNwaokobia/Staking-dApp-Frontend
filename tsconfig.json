@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "allowJs": true,       // 👈 allow .js files
+    "checkJs": false       // 👈 don’t type-check JS files
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
